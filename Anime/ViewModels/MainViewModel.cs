@@ -27,6 +27,7 @@ public partial class MainViewModel : ViewModelBase
     public MainViewModel()
     {
         Catalog = new ObservableCollection<DefaultNamespace.Anime>(CatalogManager.Istanza.AnimeDisponibili);
+        SelectedAnime = Catalog.Count > 0 ? Catalog[0] : null;
     }
 
     private static Bitmap CaricaCopertina(string nomeFile)
