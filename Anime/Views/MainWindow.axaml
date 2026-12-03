@@ -6,7 +6,7 @@
         xmlns:views="using:Anime.Views"
         mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
         x:Class="Anime.Views.MainWindow"
-        Icon="/Assets/avalonia-logo.ico"
+        Icon="/Assets/Covers/logo.jpg"
         Title="Anime">
         <views:MainView />
 </Window>
