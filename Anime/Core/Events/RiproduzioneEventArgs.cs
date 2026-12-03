@@ -2,14 +2,14 @@
 
 namespace DefaultNamespace;
 
-public class RiproduzioneEventArgs
+public class RiproduzioneEventArgs : EventArgs
 {
-    public string Titolo  { get; set; }
-    public DateTime Data { get; set; }
+    public string Titolo { get; }
+    public DateTime Orario { get; }
 
-    public RiproduzioneEventArgs(string titolo, DateTime data)
+    public RiproduzioneEventArgs(string titolo, DateTime orario)
     {
         Titolo = titolo;
-        Data = data;
+        Orario = orario;
     }
 }
